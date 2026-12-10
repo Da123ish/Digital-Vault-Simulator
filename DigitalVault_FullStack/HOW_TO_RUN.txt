@@ -1,0 +1,12 @@
+DIGITAL VAULT - FULL STACK (C backend + Node server + Web front end)
+
+Requirements: Node.js and gcc (MinGW on Windows).
+
+Run:
+  1. Open this folder in VS Code terminal
+  2. node server.js
+  3. Open http://localhost:3000
+
+The server compiles backend/digital_vault.c automatically on first run.
+Data is stored in backend/vault.dat (delete it to start with a fresh vault).
+The old console version still works: gcc backend/digital_vault.c -o vault && ./vault
